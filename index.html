@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sammy Alimam (madbooi) — Work &amp; Repository Home</title>
+    <meta
+      name="description"
+      content="Unified home index for Sammy Alimam (@madbooi): hardware-backed ventures, offline-first tools, and Bali Web Studio client builds."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Sammy Alimam</span>
+          <span class="brand-sub">madbooi.github.io</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#flagships">Flagships</a>
+          <a href="#compare">Compare</a>
+          <a href="#studio">Bali Web Studio</a>
+          <a href="#index">Full Index</a>
+          <a href="#shortlist">Shortlist</a>
+          <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <span class="sync-status tabular" id="sync-status" data-state="curated">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span id="sync-text">21 public projects</span>
+          </span>
+          <button type="button" class="cmd-btn" id="jump-search-btn" aria-label="Jump to repository search">
+            <span>Find repo</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Section 1: Opening — Swiss Edition Cover -->
+      <section class="opening" aria-labelledby="hero-title">
+        <div class="container opening-grid">
+          <h1 class="opening-title" id="hero-title">
+            Everything I build,<br />in one place<span class="accent-period">.</span>
+          </h1>
+
+          <div class="opening-context">
+            <p class="opening-copy">
+              Independent builder in Bali. One clean front door connecting hardware-backed ventures,
+              offline-first Indonesian tools, and bespoke web builds for local businesses.
+            </p>
+
+            <div class="opening-stats tabular">
+              <div>
+                <span class="stat-val" id="stat-total">21</span>
+                <span class="stat-label">Live public builds</span>
+              </div>
+              <div>
+                <span class="stat-val">4</span>
+                <span class="stat-label">Flagship products</span>
+              </div>
+              <div>
+                <span class="stat-val">16</span>
+                <span class="stat-label">Bali studio demos</span>
+              </div>
+              <div>
+                <span class="stat-val">Auto</span>
+                <span class="stat-label">GitHub API synced</span>
+              </div>
+            </div>
+          </div>
+
+          <article class="opening-work" id="lead-stage" aria-live="polite">
+            <div class="lead-meta">
+              <span class="lead-live-tag" id="lead-status">Active · Blue Ocean 2027</span>
+              <span id="lead-sublabel">Hardware &amp; Water Safety</span>
+            </div>
+
+            <div>
+              <h2 class="lead-name" id="lead-name">GalonGuard</h2>
+              <p class="lead-summary" id="lead-summary">
+                Snap-on UV-C, optical turbidity, and flow safety ring for Indonesian neighborhood
+                refill water depots. Replaces $1,500+ industrial monitors with a ~$45 open-hardware
+                sensor and storefront trust ring.
+              </p>
+            </div>
+
+            <div class="lead-metrics tabular" id="lead-metrics"></div>
+
+            <div class="lead-actions">
+              <a id="lead-live-link" class="btn" href="https://madbooi.github.io/galonguard/" target="_blank" rel="noopener noreferrer">
+                Open Live Site
+              </a>
+              <a id="lead-repo-link" class="btn btn-ghost" href="https://github.com/madbooi/galonguard" target="_blank" rel="noopener noreferrer">
+                GitHub Repo
+              </a>
+              <button type="button" class="btn btn-ghost" id="lead-preview-btn">
+                Quick Preview
+              </button>
+            </div>
+          </article>
+
+          <div class="opening-other" id="edition-switcher" role="group" aria-label="Switch lead flagship">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Flagships — The Four Core Builds -->
+      <section class="section" id="flagships" aria-labelledby="flagships-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="flagships-title">Flagship builds</h2>
+            <p class="section-lede">
+              Four core products built from field research, real unit economics, and direct user
+              interviews across Indonesia.
+            </p>
+          </div>
+
+          <div class="flagship-list" id="flagship-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Side-by-Side Build Comparator -->
+      <section class="section" id="compare" aria-labelledby="compare-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="compare-title">Compare two builds</h2>
+            <p class="section-lede">
+              Hold one flagship in place and swap another beside it to see how the problem, user,
+              and architecture differ on a single axis.
+            </p>
+          </div>
+
+          <div class="compare-controls">
+            <div class="compare-control-group">
+              <label for="compare-left">Left</label>
+              <select id="compare-left" class="swiss-select"></select>
+            </div>
+            <div class="compare-control-group">
+              <label for="compare-right">Right</label>
+              <select id="compare-right" class="swiss-select"></select>
+            </div>
+          </div>
+
+          <div class="compare-grid" id="compare-grid" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Bali Web Studio — Agency Hub & 16 Live Demos -->
+      <section class="section" id="studio" aria-labelledby="studio-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="studio-title">Bali Web Studio</h2>
+            <p class="section-lede">
+              Instead of cluttering my GitHub profile with 16 separate client repositories, every
+              Bali hospitality, surf, coffee, and fitness demo lives here by sector.
+            </p>
+          </div>
+
+          <div class="studio-banner">
+            <div>
+              <h3>Agency Portfolio Hub</h3>
+              <p>
+                Bespoke, zero-template websites for high-margin Bali businesses — 10-language
+                support, direct WhatsApp conversion, and fast static hosting.
+              </p>
+            </div>
+            <div class="lead-actions">
+              <a class="btn" href="https://madbooi.github.io/bali-web-studio/" target="_blank" rel="noopener noreferrer">
+                Open Studio Hub
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/madbooi/bali-web-studio" target="_blank" rel="noopener noreferrer">
+                Repo
+              </a>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-pills" id="studio-filters" role="group" aria-label="Filter Bali Web Studio demos by sector">
+              <!-- Populated by app.js -->
+            </div>
+            <span class="filter-count tabular" id="studio-count">Showing 16 of 16 demos</span>
+          </div>
+
+          <div class="studio-grid" id="studio-grid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Architecture & Craft -->
+      <section class="section" id="craft" aria-labelledby="craft-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="craft-title">How every repo is built</h2>
+            <p class="section-lede">
+              Whether it is a Rp 350k water-safety sensor prototype or a Seminyak villa site, the
+              same engineering standards apply.
+            </p>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-item">
+              <h3>Zero-bloat delivery</h3>
+              <p>
+                Static HTML, modern CSS, and lean JavaScript deployed straight to GitHub Pages or
+                Vercel so pages load fast on Indonesian 4G connections.
+              </p>
+            </article>
+            <article class="principle-item">
+              <h3>Field-tested first</h3>
+              <p>
+                LakuHarian came from 117 UMKM survey responses; GalonGuard targets Kemenkes SKAMRT
+                refill water data; Bali demos target real Google Maps businesses.
+              </p>
+            </article>
+            <article class="principle-item">
+              <h3>Bespoke art direction</h3>
+              <p>
+                No recycled SaaS templates. Every venture and client demo gets its own typography,
+                color palette, layout pacing, and human copy.
+              </p>
+            </article>
+            <article class="principle-item">
+              <h3>Auto-synced home</h3>
+              <p>
+                This index hydrates from the public GitHub API on load. Any new public repository
+                pushed to @madbooi appears below automatically.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Complete Live GitHub Index -->
+      <section class="section" id="index" aria-labelledby="index-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="index-title">Complete live index</h2>
+            <p class="section-lede">
+              Every public project repository on @madbooi in one searchable, sortable table.
+              Private vaults and unrelated forks stay hidden automatically.
+            </p>
+          </div>
+
+          <div class="index-toolbar">
+            <div class="search-wrap">
+              <label for="repo-search" class="sr-only">Search repositories</label>
+              <input
+                type="search"
+                id="repo-search"
+                class="search-input"
+                placeholder="Search by project name, Bali area, repo slug, or stack..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="filter-pills" id="index-category-filters" role="group" aria-label="Filter index by category">
+              <!-- Populated by app.js -->
+            </div>
+
+            <button type="button" class="btn btn-ghost btn-sm" id="refresh-github-btn">
+              Sync GitHub
+            </button>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="repo-table-caption" class="table-wrapper">
+            <table class="repo-table">
+              <caption id="repo-table-caption" class="tabular">
+                Showing 21 of 21 public projects · synced with github.com/madbooi
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">
+                    <button type="button" class="sort-btn" data-sort="name">Project</button>
+                  </th>
+                  <th scope="col">
+                    <button type="button" class="sort-btn" data-sort="category">Category</button>
+                  </th>
+                  <th scope="col">Location / Scope</th>
+                  <th scope="col">
+                    <button type="button" class="sort-btn" data-sort="language">Stack</button>
+                  </th>
+                  <th scope="col">
+                    <button type="button" class="sort-btn" data-sort="updatedAt">Updated</button>
+                  </th>
+                  <th scope="col">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="repo-table-body">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Pinboard / Shortlist -->
+      <section class="section" id="shortlist" aria-labelledby="shortlist-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" id="shortlist-title">Pinned shortlist</h2>
+            <p class="section-lede">
+              Pin any project or demo from the studio or index to assemble a quick launch list for
+              pitches, reviews, or daily work. Saved locally in your browser.
+            </p>
+          </div>
+
+          <div class="shortlist-box">
+            <p class="shortlist-empty" id="shortlist-empty">
+              Nothing pinned yet. Click “Pin” on any flagship, studio demo, or index row to add it
+              here.
+            </p>
+            <ul class="shortlist-items" id="shortlist-items" hidden></ul>
+
+            <div class="shortlist-controls">
+              <button type="button" class="btn btn-sm" id="copy-shortlist-btn" disabled>
+                Copy Shortlist Links
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-shortlist-btn" disabled>
+                Clear Shortlist
+              </button>
+              <span class="filter-count tabular" id="shortlist-feedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Colophon & Direct Links -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container colophon-grid">
+          <div>
+            <h2 class="section-title" id="about-title">Sammy Alimam</h2>
+            <p class="colophon-bio" style="margin-block-start: 1rem;">
+              15-year-old builder based in Bali, Indonesia (born in Västerås, Sweden). Focused on
+              tangible hardware ventures, resilient local software, and high-craft web engineering.
+            </p>
+          </div>
+
+          <div>
+            <p class="cell-mono" style="margin: 0 0 0.75rem;">Direct profiles</p>
+            <ul class="colophon-list">
+              <li>
+                <a href="https://github.com/madbooi" target="_blank" rel="noopener noreferrer">
+                  github.com/madbooi
+                </a>
+              </li>
+              <li>
+                <a href="https://madbooi.github.io/bali-web-studio/" target="_blank" rel="noopener noreferrer">
+                  Bali Web Studio
+                </a>
+              </li>
+              <li>
+                <a href="https://madbooi.github.io/galonguard/" target="_blank" rel="noopener noreferrer">
+                  GalonGuard (Blue Ocean 2027)
+                </a>
+              </li>
+              <li>
+                <a href="https://lakuharian.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  LakuHarian Warung PWA
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="cell-mono" style="margin: 0 0 0.75rem;">Index rules</p>
+            <p style="margin: 0; font-size: 0.94rem; color: var(--ink-muted); text-wrap: pretty;">
+              Curated entries load instantaneously; live GitHub API hydration updates timestamps
+              and appends new public repositories automatically while excluding private vaults and
+              forks.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner tabular">
+        <span>madbooi.github.io · Root Repository Home</span>
+        <span>Bali, Indonesia · Updated 2026</span>
+      </div>
+    </footer>
+
+    <!-- Native Light-Dismiss Dialog (Modern Web Guidance) -->
+    <dialog id="preview-dialog" class="preview-dialog" closedby="any" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <div class="dialog-head">
+          <div>
+            <h2 id="dialog-title">Project Preview</h2>
+            <p id="dialog-subtitle" class="cell-mono" style="margin: 0.25rem 0 0;"></p>
+          </div>
+          <form method="dialog">
+            <button type="submit" class="btn btn-ghost btn-sm" aria-label="Close preview">
+              Close
+            </button>
+          </form>
+        </div>
+
+        <div class="dialog-body">
+          <p id="dialog-summary" style="margin: 0; font-size: 1rem; color: var(--ink-muted);"></p>
+          <div class="dialog-iframe-wrap" id="dialog-iframe-wrap">
+            <button type="button" class="btn btn-ghost" id="load-iframe-btn">
+              Load Live Site Preview
+            </button>
+          </div>
+        </div>
+
+        <div class="dialog-foot">
+          <span class="cell-mono" id="dialog-url-text"></span>
+          <div class="lead-actions">
+            <a id="dialog-live-link" class="btn btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+              Open Live Site
+            </a>
+            <a id="dialog-repo-link" class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+              Inspect on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
